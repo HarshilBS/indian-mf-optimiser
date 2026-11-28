@@ -640,10 +640,9 @@ elif app_mode == "Find Best Funds (Optimiser)":
                 if hist is None or hist.empty:
                     continue
                 hist = hist.reset_index()
-                hist["date"] = pd.to_datetime(hist["date"], format="%d-%m-%Y", errors="coerce")
-                hist = hist.dropna(subset=["date", "nav"]).sort_values("date")
+                hist["date"] = pd.to_datetime(hist["date"], dayfirst=True, errors="coerce")
                 hist["nav"] = pd.to_numeric(hist["nav"], errors="coerce")
-                hist = hist.dropna(subset=["nav"])
+                hist = hist.dropna(subset=["date", "nav"]).sort_values("date")
 
                 start_mask = hist["date"] >= pd.Timestamp(start_date)
                 end_mask = hist["date"] <= pd.Timestamp(end_date)
@@ -736,9 +735,20 @@ elif app_mode == "Find Best Funds (Optimiser)":
 
                 if sel == "Best" and use_ilp and PULP_AVAILABLE:
                     try:
+                        # Soften constraints if they are obviously infeasible
+                        effective_min = min_weight
+                        if effective_min * max_funds > 1.0 + 1e-6:
+                            effective_min = 1.0 / max_funds
+                            st.caption(f"Relaxed min weight to {effective_min*100:.1f}% so the problem stays feasible.")
+
                         prob = pulp.LpProblem("mf_opt", pulp.LpMaximize)
                         codes = list(res_df["Code"])
                         score_map = dict(zip(res_df["Code"], res_df[sort_col]))
+                        # Replace NaN scores with a low value
+                        for c in codes:
+                            v = score_map.get(c)
+                            if v is None or (isinstance(v, float) and (np.isnan(v) or np.isinf(v))):
+                                score_map[c] = 0.0
                         amc_series = res_df["AMC"] if "AMC" in res_df.columns else pd.Series(["Unknown"] * len(res_df))
                         amc_map = dict(zip(codes, amc_series))
 
@@ -750,19 +760,29 @@ elif app_mode == "Find Best Funds (Optimiser)":
                         prob += pulp.lpSum(sel_var[c] for c in codes) <= int(max_funds)
                         for c in codes:
                             prob += w[c] <= max_weight * sel_var[c]
-                            prob += w[c] >= min_weight * sel_var[c]
+                            if effective_min > 0:
+                                prob += w[c] >= effective_min * sel_var[c]
 
                         for amc in set(str(a) for a in amc_map.values()):
                             codes_in = [c for c in codes if str(amc_map.get(c, "")) == amc]
                             if codes_in:
                                 prob += pulp.lpSum(w[c] for c in codes_in) <= max_amc_weight
 
+                        # Try CBC first; fall back to default solver
+                        status_code = None
+                        solver_used = "default"
                         try:
-                            status_code = prob.solve(pulp.PULP_CBC_CMD(msg=False))
+                            status_code = prob.solve(pulp.PULP_CBC_CMD(msg=False, timeLimit=30))
+                            solver_used = "CBC"
                         except Exception:
-                            status_code = prob.solve()
+                            try:
+                                status_code = prob.solve()
+                                solver_used = "default"
+                            except Exception as e2:
+                                raise RuntimeError(f"No solver available ({type(e2).__name__})")
 
-                        if pulp.LpStatus[status_code] == "Optimal":
+                        status_name = pulp.LpStatus.get(status_code, str(status_code))
+                        if status_name == "Optimal":
                             rows = []
                             for c in codes:
                                 wt = pulp.value(w[c]) or 0.0
@@ -778,9 +798,13 @@ elif app_mode == "Find Best Funds (Optimiser)":
                                     })
                             if rows:
                                 alloc_df = pd.DataFrame(rows).sort_values("Weight %", ascending=False)
-                                st.success(f"PuLP (max {int(max_amc_weight*100)}% per AMC)")
+                                st.success(f"PuLP ILP ({solver_used}) — max {int(max_amc_weight*100)}% per AMC")
+                            else:
+                                st.warning("PuLP returned Optimal but no positive weights. Falling back to greedy.")
+                        else:
+                            st.warning(f"PuLP status: {status_name} (solver={solver_used}). Constraints may be too tight. Falling back to greedy.")
                     except Exception as e:
-                        st.warning(f"PuLP failed ({type(e).__name__}). Using greedy.")
+                        st.warning(f"PuLP failed ({type(e).__name__}: {str(e)[:120]}). Using greedy.")
 
                 if alloc_df is None or alloc_df.empty:
                     alloc_df = greedy_allocate(
@@ -800,26 +824,34 @@ elif app_mode == "Find Best Funds (Optimiser)":
         # Chart top 5
         st.subheader("📈 Cumulative Growth of Top 5")
         fig = go.Figure()
+        traces_added = 0
         for _, r in res_df.head(5).iterrows():
             try:
                 hist = mf.get_scheme_historical_nav(r["Code"], as_Dataframe=True)
-                if hist is None:
+                if hist is None or hist.empty:
                     continue
                 hist = hist.reset_index()
-                hist["date"] = pd.to_datetime(hist["date"], format="%d-%m-%Y")
-                hist = hist[(hist["date"] >= pd.Timestamp(start_date)) & (hist["date"] <= pd.Timestamp(end_date))].sort_values("date")
+                hist["date"] = pd.to_datetime(hist["date"], dayfirst=True, errors="coerce")
+                hist["nav"] = pd.to_numeric(hist["nav"], errors="coerce")
+                hist = hist.dropna(subset=["date", "nav"]).sort_values("date")
+                hist = hist[(hist["date"] >= pd.Timestamp(start_date)) & (hist["date"] <= pd.Timestamp(end_date))]
                 if len(hist) > 5:
-                    base = hist["nav"].iloc[0]
-                    fig.add_trace(go.Scatter(
-                        x=hist["date"],
-                        y=hist["nav"] / base * 100,
-                        mode="lines",
-                        name=r["Scheme Name"][:35]
-                    ))
-            except Exception:
-                pass
-        fig.update_layout(title="Growth of ₹100", yaxis_title="Value", height=450)
-        st.plotly_chart(fig, use_container_width=True)
+                    base = float(hist["nav"].iloc[0])
+                    if base > 0:
+                        fig.add_trace(go.Scatter(
+                            x=hist["date"],
+                            y=hist["nav"] / base * 100,
+                            mode="lines",
+                            name=str(r["Scheme Name"])[:40]
+                        ))
+                        traces_added += 1
+            except Exception as e:
+                st.caption(f"Chart skip {r.get('Scheme Name','?')[:30]}: {type(e).__name__}")
+        if traces_added == 0:
+            st.info("Could not build growth chart (insufficient NAV points in the selected period for the top 5).")
+        else:
+            fig.update_layout(title="Growth of ₹100", yaxis_title="Value (₹100 start)", height=450)
+            st.plotly_chart(fig, use_container_width=True)
 
 else:
     st.info("**Analyse My Portfolio** mode: search and add your holdings (coming in next update). Use Find Best Funds for now.")
