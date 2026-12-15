@@ -257,10 +257,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 148123,Debt Scheme - Dynamic Bond,UTI Mutual Fund,UTI - Dynamic Bond Fund ( Segregated - 17022020),Dynamic Bond,Unknown,Unknown
 148119,Debt Scheme - Dynamic Bond,UTI Mutual Fund,UTI - Dynamic Bond Fund ( Segregated - 17022020),Dynamic Bond,Unknown,Unknown
 148126,Debt Scheme - Dynamic Bond,UTI Mutual Fund,UTI - Dynamic Bond Fund ( Segregated - 17022020),Dynamic Bond,Unknown,Unknown
-153206,Debt Scheme - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Direct,Growth
-153207,Debt Scheme - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Direct,IDCW
-153211,Debt Scheme - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Regular,Growth
-153209,Debt Scheme - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Regular,IDCW
 108557,Debt Scheme - Gilt Fund,Bandhan Mutual Fund,Bandhan Gilt    Fund,Gilt Fund,Regular,IDCW
 118467,Debt Scheme - Gilt Fund,Bandhan Mutual Fund,Bandhan Gilt   Fund,Gilt Fund,Direct,IDCW
 118464,Debt Scheme - Gilt Fund,Bandhan Mutual Fund,Bandhan Gilt   Fund,Gilt Fund,Direct,Growth
@@ -297,13 +293,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 100370,Debt Scheme - Gilt Fund,ICICI Prudential Mutual Fund,ICICI Prudential Gilt Fund,Gilt Fund,Unknown,Unknown
 100371,Debt Scheme - Gilt Fund,ICICI Prudential Mutual Fund,ICICI Prudential Gilt Fund,Gilt Fund,Unknown,Unknown
 100372,Debt Scheme - Gilt Fund,ICICI Prudential Mutual Fund,ICICI Prudential Gilt Fund,Gilt Fund,Unknown,Unknown
-100281,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,Growth
-119757,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Direct,Growth
-100280,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,IDCW
-100265,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,Growth
-119759,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Direct,Growth
-100264,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,IDCW
-119758,Debt Scheme - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Direct,IDCW
 118670,Debt Scheme - Gilt Fund,Nippon India Mutual Fund,Nippon India Gilt Fund,Gilt Fund,Direct,IDCW
 118669,Debt Scheme - Gilt Fund,Nippon India Mutual Fund,Nippon India Gilt Fund,Gilt Fund,Direct,IDCW
 118673,Debt Scheme - Gilt Fund,Nippon India Mutual Fund,Nippon India Gilt Fund,Gilt Fund,Direct,IDCW
@@ -344,16 +333,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 150406,Debt Scheme - Gilt Fund,Union Mutual Fund,Union Gilt Fund,Gilt Fund,Regular,IDCW
 150405,Debt Scheme - Gilt Fund,Union Mutual Fund,Union Gilt Fund,Gilt Fund,Regular,Growth
 150457,Debt Scheme - Gilt Fund,Union Mutual Fund,Union Gilt Fund,Gilt Fund,Regular,IDCW
-151835,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
-151838,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
-151833,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,Growth
-151836,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
-151834,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
-151839,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
-151841,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
-151837,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,Growth
-151842,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
-151840,Debt Scheme - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
 108692,Debt Scheme - Liquid Fund,Bandhan Mutual Fund,BANDHAN LIQUID Fund,Liquid Fund,Regular,IDCW
 108690,Debt Scheme - Liquid Fund,Bandhan Mutual Fund,BANDHAN LIQUID Fund,Liquid Fund,Regular,Growth
 108693,Debt Scheme - Liquid Fund,Bandhan Mutual Fund,BANDHAN LIQUID Fund,Liquid Fund,Regular,IDCW
@@ -826,18 +805,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 145485,Debt Scheme - Overnight Fund,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,Overnight Fund,Regular,IDCW
 145486,Debt Scheme - Overnight Fund,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,Overnight Fund,Direct,Growth
 145481,Debt Scheme - Overnight Fund,Aditya Birla Sun Life Mutual Fund,ADITYA BIRLA SUN LIFE OVERNIGHT FUND,Overnight Fund,Regular,Growth
-153437,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
-153438,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
-151843,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
-151850,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
-151849,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,Growth
-151845,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
-151844,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
-151852,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
-151847,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
-151851,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,Growth
-151848,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
-151846,Debt Scheme - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
 146190,Debt Scheme - Overnight Fund,Bandhan Mutual Fund,BANDHAN Overnight Fund,Overnight Fund,Direct,IDCW
 146191,Debt Scheme - Overnight Fund,Bandhan Mutual Fund,BANDHAN Overnight Fund,Overnight Fund,Direct,Growth
 146183,Debt Scheme - Overnight Fund,Bandhan Mutual Fund,BANDHAN Overnight Fund,Overnight Fund,Direct,IDCW
@@ -1918,18 +1885,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 147931,Equity Scheme - Sectoral/ Thematic,Axis Mutual Fund,Axis ESG Integration Strategy Fund,Sectoral/Thematic,Direct,IDCW
 147929,Equity Scheme - Sectoral/ Thematic,Axis Mutual Fund,Axis ESG Integration Strategy Fund,Sectoral/Thematic,Regular,Growth
 147930,Equity Scheme - Sectoral/ Thematic,Axis Mutual Fund,Axis ESG Integration Strategy Fund,Sectoral/Thematic,Regular,IDCW
-153937,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral/Thematic,Direct,Growth
-153938,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral/Thematic,Direct,IDCW
-153935,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral/Thematic,Regular,Growth
-153936,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral/Thematic,Regular,IDCW
-153075,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Sectoral/Thematic,Direct,Growth
-153074,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Sectoral/Thematic,Direct,IDCW
-153072,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Sectoral/Thematic,Regular,Growth
-153073,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Sectoral/Thematic,Regular,IDCW
-153157,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Sectoral/Thematic,Direct,Growth
-153156,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Sectoral/Thematic,Direct,IDCW
-153155,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Sectoral/Thematic,Regular,Growth
-153158,Equity Scheme - Sectoral/ Thematic,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Sectoral/Thematic,Regular,IDCW
 154093,Equity Scheme - Sectoral/ Thematic,Bank of India Mutual Fund,Bank of India Banking & Financial Services Fund,Sectoral/Thematic,Direct,Growth
 154094,Equity Scheme - Sectoral/ Thematic,Bank of India Mutual Fund,Bank of India Banking & Financial Services Fund,Sectoral/Thematic,Direct,IDCW
 154095,Equity Scheme - Sectoral/ Thematic,Bank of India Mutual Fund,Bank of India Banking & Financial Services Fund,Sectoral/Thematic,Regular,Growth
@@ -3159,6 +3114,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 153516,Equity Schemes - Multi Cap Fund,UTI Mutual Fund,UTI Multi Cap Fund,Multi Cap Fund,Regular,Growth
 152071,Equity Schemes - Multi Cap Fund,WhiteOak Capital Mutual Fund,WhiteOak Capital Multi Cap Fund,Multi Cap Fund,Direct,Growth
 152072,Equity Schemes - Multi Cap Fund,WhiteOak Capital Mutual Fund,WhiteOak Capital Multi Cap Fund,Multi Cap Fund,Regular,Growth
+153937,Equity Schemes - Sectoral Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral Fund,Direct,Growth
+153938,Equity Schemes - Sectoral Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral Fund,Direct,IDCW
+153935,Equity Schemes - Sectoral Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral Fund,Regular,Growth
+153936,Equity Schemes - Sectoral Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Banking and Financial Services Fund,Sectoral Fund,Regular,IDCW
 151816,Equity Schemes - Sectoral Fund,Bandhan Mutual Fund,BANDHAN FINANCIAL SERVICES FUND,Sectoral Fund,Direct,Growth
 151817,Equity Schemes - Sectoral Fund,Bandhan Mutual Fund,BANDHAN FINANCIAL SERVICES FUND,Sectoral Fund,Direct,IDCW
 151818,Equity Schemes - Sectoral Fund,Bandhan Mutual Fund,BANDHAN FINANCIAL SERVICES FUND,Sectoral Fund,Regular,Growth
@@ -3322,6 +3281,18 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 153622,Equity Schemes - Thematic Fund,Axis Mutual Fund,Axis Services Opportunities Fund,Thematic Fund,Direct,IDCW
 153621,Equity Schemes - Thematic Fund,Axis Mutual Fund,Axis Services Opportunities Fund,Thematic Fund,Regular,Growth
 153623,Equity Schemes - Thematic Fund,Axis Mutual Fund,Axis Services Opportunities Fund,Thematic Fund,Regular,IDCW
+154807,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,Thematic Fund,Direct,IDCW
+154808,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,Thematic Fund,Direct,Growth
+154806,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,Thematic Fund,Regular,Growth
+154809,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Business Cycle Fund,Thematic Fund,Regular,IDCW
+153075,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Thematic Fund,Direct,Growth
+153074,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Thematic Fund,Direct,IDCW
+153072,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Thematic Fund,Regular,Growth
+153073,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Consumption Fund,Thematic Fund,Regular,IDCW
+153157,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Thematic Fund,Direct,Growth
+153156,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Thematic Fund,Direct,IDCW
+153155,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Thematic Fund,Regular,Growth
+153158,Equity Schemes - Thematic Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Healthcare Fund,Thematic Fund,Regular,IDCW
 152878,Equity Schemes - Thematic Fund,Bandhan Mutual Fund,Bandhan Business Cycle Fund,Thematic Fund,Direct,Growth
 152879,Equity Schemes - Thematic Fund,Bandhan Mutual Fund,Bandhan Business Cycle Fund,Thematic Fund,Direct,IDCW
 152877,Equity Schemes - Thematic Fund,Bandhan Mutual Fund,Bandhan Business Cycle Fund,Thematic Fund,Regular,Growth
@@ -3562,7 +3533,7 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 120752,Equity Schemes - Value Fund,UTI Mutual Fund,UTI Value Fund,Value Fund,Direct,IDCW
 103098,Equity Schemes - Value Fund,UTI Mutual Fund,UTI Value Fund,Value Fund,Regular,Growth
 103097,Equity Schemes - Value Fund,UTI Mutual Fund,UTI Value Fund,Value Fund,Regular,IDCW
-151533,Exchange Traded Funds (ETFs) - Debt ETF,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life CRISIL Liquid Overnight ETF,Debt ETF,Unknown,Unknown
+151533,Exchange Traded Funds (ETFs) - Debt ETF,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life CRISIL Liquid Overnight ETF-IDCW,Debt ETF,Unknown,IDCW
 154593,Exchange Traded Funds (ETFs) - Debt ETF,DSP Mutual Fund,DSP NIFTY 10 YR BENCHMARK G-SEC ETF,Debt ETF,Unknown,Unknown
 152891,Exchange Traded Funds (ETFs) - Debt ETF,Groww Mutual Fund,Groww Nifty 1D Rate Liquid ETF,Debt ETF,Unknown,Unknown
 153045,Exchange Traded Funds (ETFs) - Debt ETF,Mirae Asset Mutual Fund,Mirae Asset Nifty 1D Rate Liquid ETF - Growth,Debt ETF,Unknown,Growth
@@ -3610,6 +3581,7 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154765,Exchange Traded Funds (ETFs) - Equity ETF,HDFC Mutual Fund,HDFC FTSE India Equity ETF,Equity ETF,Direct,Growth
 154504,Exchange Traded Funds (ETFs) - Equity ETF,HDFC Mutual Fund,HDFC Nifty Metal ETF,Equity ETF,Unknown,Growth
 154537,Exchange Traded Funds (ETFs) - Equity ETF,Invesco Mutual Fund,Invesco India BSE Sensex ETF,Equity ETF,Regular,Growth
+154894,Exchange Traded Funds (ETFs) - Equity ETF,Invesco Mutual Fund,Invesco India BSE Top 10 Banks ETF,Equity ETF,Regular,Growth
 115284,Exchange Traded Funds (ETFs) - Equity ETF,Invesco Mutual Fund,Invesco India Nifty 50 Exchange Traded Fund,Equity ETF,Regular,Growth
 154536,Exchange Traded Funds (ETFs) - Equity ETF,Invesco Mutual Fund,Invesco India Nifty Bank ETF,Equity ETF,Regular,Growth
 154550,Exchange Traded Funds (ETFs) - Equity ETF,Jio BlackRock Mutual Fund,JioBlackRock Nifty 50 ETF,Equity ETF,Unknown,Unknown
@@ -3647,13 +3619,13 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154060,Exchange Traded Funds (ETFs) - Equity ETF,Mirae Asset Mutual Fund,Mirae Asset Nifty Top 20 Equal Weight ETF,Equity ETF,Unknown,Unknown
 153519,Exchange Traded Funds (ETFs) - Equity ETF,Mirae Asset Mutual Fund,Mirae Asset Nifty50 Equal Weight ETF,Equity ETF,Unknown,Unknown
 152811,Exchange Traded Funds (ETFs) - Equity ETF,Mirae Asset Mutual Fund,Mirae Asset Nifty500 Multicap 50:25:25 ETF,Equity ETF,Unknown,Unknown
-149169,Exchange Traded Funds (ETFs) - Equity ETF,Mirae Asset Mutual Fund,Mirae Asset S&P 500 Top 50 ETF,Equity ETF,Unknown,Unknown
 154551,Exchange Traded Funds (ETFs) - Equity ETF,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Metal ETF,Equity ETF,Unknown,Unknown
 154552,Exchange Traded Funds (ETFs) - Equity ETF,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Oil & Gas ETF,Equity ETF,Unknown,Unknown
 154942,Exchange Traded Funds (ETFs) - Equity ETF,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Private Bank ETF,Equity ETF,Direct,Growth
 154941,Exchange Traded Funds (ETFs) - Equity ETF,Motilal Oswal Mutual Fund,Motilal Oswal Nifty PSU Bank ETF,Equity ETF,Direct,Growth
 154943,Exchange Traded Funds (ETFs) - Equity ETF,Motilal Oswal Mutual Fund,Motilal Oswal Nifty REITS & Realty ETF,Equity ETF,Direct,Growth
 154940,Exchange Traded Funds (ETFs) - Equity ETF,Motilal Oswal Mutual Fund,Motilal Oswal Nifty500 Growth 50 ETF,Equity ETF,Direct,Growth
+147579,Exchange Traded Funds (ETFs) - Equity ETF,Nippon India Mutual Fund,Nippon India ETF BSE Sensex Next 50,Equity ETF,Direct,Unknown
 154826,Exchange Traded Funds (ETFs) - Equity ETF,SBI Mutual Fund,SBI BSE India Defence ETF,Equity ETF,Regular,Growth
 146388,Exchange Traded Funds (ETFs) - Equity ETF,UTI Mutual Fund,UTI - BSE Sensex Next 50 Exchange Traded Fund,Equity ETF,Direct,Growth
 141665,Exchange Traded Funds (ETFs) - Equity ETF,UTI Mutual Fund,UTI - Nifty Next 50 Exchange Traded Fund,Equity ETF,Direct,Growth
@@ -3672,6 +3644,7 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 153837,Exchange Traded Funds (ETFs) - Equity ETF,Zerodha CASE Mutual Fund,Zerodha CASE Nifty Smallcap 100 ETF,Equity ETF,Direct,Unknown
 149379,Exchange Traded Funds (ETFs) - ETFs investing overseas,Mirae Asset Mutual Fund,Mirae Asset Hang Seng TECH ETF,ETFs investing overseas,Unknown,Unknown
 148927,Exchange Traded Funds (ETFs) - ETFs investing overseas,Mirae Asset Mutual Fund,Mirae Asset NYSE FANG+ ETF,ETFs investing overseas,Unknown,Unknown
+149169,Exchange Traded Funds (ETFs) - ETFs investing overseas,Mirae Asset Mutual Fund,Mirae Asset S&P 500 Top 50 ETF,ETFs investing overseas,Unknown,Unknown
 153357,Exchange Traded Funds (ETFs) - Gold ETF,360 ONE Mutual Fund,360 ONE Gold ETF,Gold ETF,Direct,Growth
 153826,Exchange Traded Funds (ETFs) - Gold ETF,Angel One Mutual Fund,ANGEL ONE GOLD ETF,Gold ETF,Direct,Unknown
 113434,Exchange Traded Funds (ETFs) - Gold ETF,Axis Mutual Fund,Axis Gold ETF,Gold ETF,Unknown,Unknown
@@ -3970,6 +3943,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154883,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),quant Mutual Fund,quant Silver ETF FOF,Fund of Funds Scheme (Domestic),Regular,Growth
 154884,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),quant Mutual Fund,quant Silver ETF FOF,Fund of Funds Scheme (Domestic),Direct,IDCW
 154885,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),quant Mutual Fund,quant Silver ETF FOF,Fund of Funds Scheme (Domestic),Regular,IDCW
+154908,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI BSE India Defence ETF FOF,Fund of Funds Scheme (Domestic),Direct,Growth
+154903,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI BSE India Defence ETF FOF,Fund of Funds Scheme (Domestic),Direct,IDCW
+154909,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI BSE India Defence ETF FOF,Fund of Funds Scheme (Domestic),Regular,Growth
+154910,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI BSE India Defence ETF FOF,Fund of Funds Scheme (Domestic),Regular,IDCW
 154526,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI Nifty Midcap 150 Momentum 50 ETF FOF,Fund of Funds Scheme (Domestic),Direct,Growth
 154527,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI Nifty Midcap 150 Momentum 50 ETF FOF,Fund of Funds Scheme (Domestic),Direct,IDCW
 154523,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),SBI Mutual Fund,SBI Nifty Midcap 150 Momentum 50 ETF FOF,Fund of Funds Scheme (Domestic),Regular,Growth
@@ -4495,10 +4472,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 151308,Hybrid Scheme - Multi Asset Allocation,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Multi Asset Allocation Fund,Multi Asset Allocation,Direct,IDCW
 151309,Hybrid Scheme - Multi Asset Allocation,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Multi Asset Allocation Fund,Multi Asset Allocation,Regular,Growth
 151310,Hybrid Scheme - Multi Asset Allocation,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Multi Asset Allocation Fund,Multi Asset Allocation,Regular,IDCW
-152639,Hybrid Scheme - Multi Asset Allocation,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation,Direct,Growth
-152641,Hybrid Scheme - Multi Asset Allocation,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation,Direct,IDCW
-152642,Hybrid Scheme - Multi Asset Allocation,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation,Regular,Growth
-152640,Hybrid Scheme - Multi Asset Allocation,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation,Regular,IDCW
 152324,Hybrid Scheme - Multi Asset Allocation,Bandhan Mutual Fund,BANDHAN MULTI ASSET ALLOCATION FUND,Multi Asset Allocation,Direct,Growth
 152323,Hybrid Scheme - Multi Asset Allocation,Bandhan Mutual Fund,BANDHAN MULTI ASSET ALLOCATION FUND,Multi Asset Allocation,Direct,IDCW
 152326,Hybrid Scheme - Multi Asset Allocation,Bandhan Mutual Fund,BANDHAN MULTI ASSET ALLOCATION FUND,Multi Asset Allocation,Regular,Growth
@@ -4507,10 +4480,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 152399,Hybrid Scheme - Multi Asset Allocation,Bank of India Mutual Fund,Bank of India Multi Asset Allocation Fund,Multi Asset Allocation,Direct,IDCW
 152398,Hybrid Scheme - Multi Asset Allocation,Bank of India Mutual Fund,Bank of India Multi Asset Allocation Fund,Multi Asset Allocation,Regular,Growth
 152395,Hybrid Scheme - Multi Asset Allocation,Bank of India Mutual Fund,Bank of India Multi Asset Allocation Fund,Multi Asset Allocation,Regular,IDCW
-150865,Hybrid Scheme - Multi Asset Allocation,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund,Multi Asset Allocation,Direct,Growth
-150866,Hybrid Scheme - Multi Asset Allocation,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund,Multi Asset Allocation,Direct,IDCW
-150863,Hybrid Scheme - Multi Asset Allocation,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund,Multi Asset Allocation,Regular,Growth
-150864,Hybrid Scheme - Multi Asset Allocation,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Fund,Multi Asset Allocation,Regular,IDCW
 154232,Hybrid Scheme - Multi Asset Allocation,Capitalmind Mutual Fund,Capitalmind Multi Asset Allocation Fund,Multi Asset Allocation,Direct,Growth
 154212,Hybrid Scheme - Multi Asset Allocation,Capitalmind Mutual Fund,Capitalmind Multi Asset Allocation Fund,Multi Asset Allocation,Direct,IDCW
 154231,Hybrid Scheme - Multi Asset Allocation,Capitalmind Mutual Fund,Capitalmind Multi Asset Allocation Fund,Multi Asset Allocation,Regular,Growth
@@ -4685,6 +4654,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 130774,Hybrid Schemes - Arbitrage Fund,Axis Mutual Fund,Axis Arbitrage Fund,Arbitrage Fund,Direct,IDCW
 130771,Hybrid Schemes - Arbitrage Fund,Axis Mutual Fund,Axis Arbitrage Fund,Arbitrage Fund,Regular,Growth
 130776,Hybrid Schemes - Arbitrage Fund,Axis Mutual Fund,Axis Arbitrage Fund,Arbitrage Fund,Regular,IDCW
+154951,Hybrid Schemes - Arbitrage Fund,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,Arbitrage Fund,Direct,Growth
+154958,Hybrid Schemes - Arbitrage Fund,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,Arbitrage Fund,Direct,IDCW
+154960,Hybrid Schemes - Arbitrage Fund,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,Arbitrage Fund,Regular,Growth
+154959,Hybrid Schemes - Arbitrage Fund,Canara Robeco Mutual Fund,Canara Robeco Arbitrage Fund,Arbitrage Fund,Regular,IDCW
 154320,Hybrid Schemes - Arbitrage Fund,Groww Mutual Fund,Groww Arbitrage Fund,Arbitrage Fund,Direct,Growth
 154323,Hybrid Schemes - Arbitrage Fund,Groww Mutual Fund,Groww Arbitrage Fund,Arbitrage Fund,Direct,IDCW
 154325,Hybrid Schemes - Arbitrage Fund,Groww Mutual Fund,Groww Arbitrage Fund,Arbitrage Fund,Regular,Growth
@@ -4973,6 +4946,14 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 120523,Hybrid Schemes - Multi Asset Allocation Fund,Axis Mutual Fund,Axis Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,IDCW
 113064,Hybrid Schemes - Multi Asset Allocation Fund,Axis Mutual Fund,Axis Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,Growth
 113065,Hybrid Schemes - Multi Asset Allocation Fund,Axis Mutual Fund,Axis Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,IDCW
+152639,Hybrid Schemes - Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,Growth
+152641,Hybrid Schemes - Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,IDCW
+152642,Hybrid Schemes - Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,Growth
+152640,Hybrid Schemes - Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,IDCW
+150865,Hybrid Schemes - Multi Asset Allocation Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,Growth
+150866,Hybrid Schemes - Multi Asset Allocation Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,IDCW
+150863,Hybrid Schemes - Multi Asset Allocation Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,Growth
+150864,Hybrid Schemes - Multi Asset Allocation Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,IDCW
 153465,Hybrid Schemes - Multi Asset Allocation Fund,Canara Robeco Mutual Fund,Canara Robeco Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,Growth
 153468,Hybrid Schemes - Multi Asset Allocation Fund,Canara Robeco Mutual Fund,Canara Robeco Multi Asset Allocation Fund,Multi Asset Allocation Fund,Direct,IDCW
 153466,Hybrid Schemes - Multi Asset Allocation Fund,Canara Robeco Mutual Fund,Canara Robeco Multi Asset Allocation Fund,Multi Asset Allocation Fund,Regular,Growth
@@ -5833,6 +5814,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 116471,Income/Debt Oriented Schemes - Gilt Fund,Axis Mutual Fund,Axis Gilt Fund,Gilt Fund,Regular,Growth
 116472,Income/Debt Oriented Schemes - Gilt Fund,Axis Mutual Fund,Axis Gilt Fund,Gilt Fund,Regular,IDCW
 116470,Income/Debt Oriented Schemes - Gilt Fund,Axis Mutual Fund,Axis Gilt Fund,Gilt Fund,Regular,IDCW
+153206,Income/Debt Oriented Schemes - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Direct,Growth
+153207,Income/Debt Oriented Schemes - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Direct,IDCW
+153211,Income/Debt Oriented Schemes - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Regular,Growth
+153209,Income/Debt Oriented Schemes - Gilt Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Gilt Fund,Gilt Fund,Regular,IDCW
 119341,Income/Debt Oriented Schemes - Gilt Fund,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS GILT FUND,Gilt Fund,Direct,Growth
 119340,Income/Debt Oriented Schemes - Gilt Fund,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS GILT FUND,Gilt Fund,Direct,IDCW
 101187,Income/Debt Oriented Schemes - Gilt Fund,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS GILT FUND,Gilt Fund,Regular,Growth
@@ -5873,6 +5858,13 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 107477,Income/Debt Oriented Schemes - Gilt Fund,Invesco Mutual Fund,Invesco India Gilt Fund,Gilt Fund,Regular,Growth
 107471,Income/Debt Oriented Schemes - Gilt Fund,Invesco Mutual Fund,Invesco India Gilt Fund,Gilt Fund,Regular,IDCW
 107472,Income/Debt Oriented Schemes - Gilt Fund,Invesco Mutual Fund,Invesco India Gilt Fund,Gilt Fund,Regular,IDCW
+100281,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,Growth
+119757,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Direct,Growth
+100280,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,IDCW
+100265,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,Growth
+119759,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Direct,Growth
+100264,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Regular,IDCW
+119758,Income/Debt Oriented Schemes - Gilt Fund,Kotak Mahindra Mutual Fund,Kotak Gilt Fund,Gilt Fund,Direct,IDCW
 120282,Income/Debt Oriented Schemes - Gilt Fund,LIC Mutual Fund,LIC MF Gilt Fund,Gilt Fund,Direct,Growth
 120283,Income/Debt Oriented Schemes - Gilt Fund,LIC Mutual Fund,LIC MF Gilt Fund,Gilt Fund,Direct,IDCW
 100319,Income/Debt Oriented Schemes - Gilt Fund,LIC Mutual Fund,LIC MF Gilt Fund,Gilt Fund,Unknown,Growth
@@ -5938,6 +5930,16 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 112713,Income/Debt Oriented Schemes - Liquid Fund,Axis Mutual Fund,Axis Liquid Fund,Liquid Fund,Unknown,Growth
 112714,Income/Debt Oriented Schemes - Liquid Fund,Axis Mutual Fund,Axis Liquid Fund,Liquid Fund,Unknown,IDCW
 112715,Income/Debt Oriented Schemes - Liquid Fund,Axis Mutual Fund,Axis Liquid Fund,Liquid Fund,Unknown,IDCW
+151835,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
+151838,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
+151833,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,Growth
+151836,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
+151834,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Direct,IDCW
+151839,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
+151841,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
+151837,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,Growth
+151842,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
+151840,Income/Debt Oriented Schemes - Liquid Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Liquid Fund,Liquid Fund,Regular,IDCW
 119414,Income/Debt Oriented Schemes - Liquid Fund,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS LIQUID FUND,Liquid Fund,Direct,IDCW
 119415,Income/Debt Oriented Schemes - Liquid Fund,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS LIQUID FUND,Liquid Fund,Direct,Growth
 119416,Income/Debt Oriented Schemes - Liquid Fund,Baroda BNP Paribas Mutual Fund,BARODA BNP PARIBAS LIQUID FUND,Liquid Fund,Direct,IDCW
@@ -6450,6 +6452,7 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 119747,Income/Debt Oriented Schemes - Money Market Fund,Kotak Mahindra Mutual Fund,Kotak Money Market Fund,Money Market Fund,Direct,IDCW
 154612,Income/Debt Oriented Schemes - Money Market Fund,Kotak Mahindra Mutual Fund,Kotak Money Market Fund,Money Market Fund,Direct,IDCW
 154507,Income/Debt Oriented Schemes - Money Market Fund,Kotak Mahindra Mutual Fund,Kotak Money Market Fund,Money Market Fund,Direct,IDCW
+154611,Income/Debt Oriented Schemes - Money Market Fund,Kotak Mahindra Mutual Fund,Kotak Money Market Fund,Money Market Fund,Unknown,Unknown
 154508,Income/Debt Oriented Schemes - Money Market Fund,Kotak Mahindra Mutual Fund,Kotak Money Market Fund,Money Market Fund,Regular,IDCW
 149112,Income/Debt Oriented Schemes - Money Market Fund,Mirae Asset Mutual Fund,Mirae Asset Money Market Fund,Money Market Fund,Direct,Growth
 149113,Income/Debt Oriented Schemes - Money Market Fund,Mirae Asset Mutual Fund,Mirae Asset Money Market Fund,Money Market Fund,Direct,IDCW
@@ -6478,6 +6481,18 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 146678,Income/Debt Oriented Schemes - Overnight Fund,Axis Mutual Fund,Axis Overnight Fund,Overnight Fund,Regular,Growth
 146681,Income/Debt Oriented Schemes - Overnight Fund,Axis Mutual Fund,Axis Overnight Fund,Overnight Fund,Regular,IDCW
 146680,Income/Debt Oriented Schemes - Overnight Fund,Axis Mutual Fund,Axis Overnight Fund,Overnight Fund,Regular,IDCW
+153437,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
+153438,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
+151843,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
+151850,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
+151849,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,Growth
+151845,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
+151844,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Direct,IDCW
+151852,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
+151847,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
+151851,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,Growth
+151848,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
+151846,Income/Debt Oriented Schemes - Overnight Fund,Bajaj Finserv Mutual Fund,Bajaj Finserv Overnight Fund,Overnight Fund,Regular,IDCW
 147197,Income/Debt Oriented Schemes - Overnight Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Overnight Fund,Overnight Fund,Direct,IDCW
 147196,Income/Debt Oriented Schemes - Overnight Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Overnight Fund,Overnight Fund,Direct,Growth
 147195,Income/Debt Oriented Schemes - Overnight Fund,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas Overnight Fund,Overnight Fund,Direct,IDCW
@@ -6583,6 +6598,15 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154653,Income/Debt Oriented Schemes - Sectoral Fund,DSP Mutual Fund,DSP Financial Services Sectoral Debt Fund,Sectoral Fund,Direct,IDCW
 154655,Income/Debt Oriented Schemes - Sectoral Fund,DSP Mutual Fund,DSP Financial Services Sectoral Debt Fund,Sectoral Fund,Regular,Growth
 154652,Income/Debt Oriented Schemes - Sectoral Fund,DSP Mutual Fund,DSP Financial Services Sectoral Debt Fund,Sectoral Fund,Regular,IDCW
+154934,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Direct,IDCW
+154930,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Direct,Growth
+154933,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Direct,IDCW
+154932,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Direct,IDCW
+154927,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Regular,IDCW
+154929,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Regular,IDCW
+154925,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Regular,Growth
+154928,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Regular,IDCW
+154926,Income/Debt Oriented Schemes - Sectoral Fund,Invesco Mutual Fund,Invesco India Financial Services Debt Fund,Sectoral Fund,Regular,IDCW
 154866,Income/Debt Oriented Schemes - Sectoral Fund,UTI Mutual Fund,UTI Financial Services Debt Fund,Sectoral Fund,Direct,Growth
 154868,Income/Debt Oriented Schemes - Sectoral Fund,UTI Mutual Fund,UTI Financial Services Debt Fund,Sectoral Fund,Direct,IDCW
 154867,Income/Debt Oriented Schemes - Sectoral Fund,UTI Mutual Fund,UTI Financial Services Debt Fund,Sectoral Fund,Regular,Growth
@@ -7259,6 +7283,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 151575,Index Funds - Debt Funds,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas NIFTY SDL December 2028 Index Fund,Debt Funds,Direct,IDCW
 151576,Index Funds - Debt Funds,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas NIFTY SDL December 2028 Index Fund,Debt Funds,Regular,Growth
 151573,Index Funds - Debt Funds,Baroda BNP Paribas Mutual Fund,Baroda BNP Paribas NIFTY SDL December 2028 Index Fund,Debt Funds,Regular,IDCW
+154946,Index Funds - Debt Funds,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,Debt Funds,Regular,Growth
+154950,Index Funds - Debt Funds,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,Debt Funds,Direct,IDCW
+154947,Index Funds - Debt Funds,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,Debt Funds,Regular,IDCW
+154948,Index Funds - Debt Funds,DSP Mutual Fund,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,Debt Funds,Direct,Growth
 149966,Index Funds - Debt Funds,HSBC Mutual Fund,HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund,Debt Funds,Direct,Growth
 149962,Index Funds - Debt Funds,HSBC Mutual Fund,HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund,Debt Funds,Direct,IDCW
 149963,Index Funds - Debt Funds,HSBC Mutual Fund,HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund,Debt Funds,Regular,Growth
@@ -7281,6 +7309,8 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 150789,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund,Debt Funds,Direct,IDCW
 150790,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund,Debt Funds,Regular,Growth
 150791,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund,Debt Funds,Regular,IDCW
+154996,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,Debt Funds,Direct,Growth
+154997,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,Debt Funds,Regular,Growth
 153634,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 9-12 Months Debt Index Fund,Debt Funds,Direct,Growth
 153635,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 9-12 Months Debt Index Fund,Debt Funds,Direct,IDCW
 153636,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset CRISIL-IBX Financial Services 9-12 Months Debt Index Fund,Debt Funds,Regular,Growth
@@ -7293,6 +7323,8 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 151692,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset Nifty SDL June 2028 Index Fund,Debt Funds,Direct,IDCW
 151694,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset Nifty SDL June 2028 Index Fund,Debt Funds,Regular,Growth
 151693,Index Funds - Debt Funds,Mirae Asset Mutual Fund,Mirae Asset Nifty SDL June 2028 Index Fund,Debt Funds,Regular,IDCW
+154919,Index Funds - Debt Funds,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,Debt Funds,Direct,Growth
+154920,Index Funds - Debt Funds,Nippon India Mutual Fund,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,Debt Funds,Regular,Growth
 154467,Index Funds - Debt Funds,SBI Mutual Fund,SBI Crisil - IBX SDL Index - June 2034 Index Fund,Debt Funds,Direct,Growth
 154470,Index Funds - Debt Funds,SBI Mutual Fund,SBI Crisil - IBX SDL Index - June 2034 Index Fund,Debt Funds,Direct,IDCW
 154468,Index Funds - Debt Funds,SBI Mutual Fund,SBI Crisil - IBX SDL Index - June 2034 Index Fund,Debt Funds,Regular,Growth
@@ -7404,6 +7436,8 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 153830,Index Funds - Equity Funds,Axis Mutual Fund,Axis Nifty500 Quality 50 Index Fund,Equity Funds,Regular,Growth
 152949,Index Funds - Equity Funds,Axis Mutual Fund,Axis Nifty500 Value 50 Index Fund,Equity Funds,Direct,Growth
 152950,Index Funds - Equity Funds,Axis Mutual Fund,Axis Nifty500 Value 50 Index Fund,Equity Funds,Regular,Growth
+154917,Index Funds - Equity Funds,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund,Equity Funds,Direct,Growth
+154918,Index Funds - Equity Funds,Bandhan Mutual Fund,Bandhan Nifty Commodities Index Fund,Equity Funds,Regular,Growth
 154301,Index Funds - Equity Funds,Choice Mutual Fund,Choice Nifty 50 Index Fund,Equity Funds,Direct,Growth
 154302,Index Funds - Equity Funds,Choice Mutual Fund,Choice Nifty 50 Index Fund,Equity Funds,Regular,Growth
 154304,Index Funds - Equity Funds,Choice Mutual Fund,Choice Nifty Next 50 Index Fund,Equity Funds,Direct,Growth
@@ -7478,6 +7512,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154714,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty India Defence Index Fund,Equity Funds,Direct,IDCW
 154713,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty India Defence Index Fund,Equity Funds,Regular,Growth
 154715,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty India Defence Index Fund,Equity Funds,Regular,IDCW
+154897,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,Equity Funds,Direct,Growth
+154900,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,Equity Funds,Direct,IDCW
+154895,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,Equity Funds,Regular,Growth
+154896,Index Funds - Equity Funds,Invesco Mutual Fund,Invesco India Nifty Metal Index Fund,Equity Funds,Regular,IDCW
 153787,Index Funds - Equity Funds,Jio BlackRock Mutual Fund,JioBlackRock Nifty 50 Index Fund,Equity Funds,Direct,Growth
 154633,Index Funds - Equity Funds,Jio BlackRock Mutual Fund,JioBlackRock Nifty 50 Index Fund,Equity Funds,Regular,Growth
 153788,Index Funds - Equity Funds,Jio BlackRock Mutual Fund,JioBlackRock Nifty Midcap 150 Index Fund,Equity Funds,Direct,Growth
@@ -7498,6 +7536,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154755,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Capital Markets Index Fund,Equity Funds,Direct,IDCW
 154756,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Capital Markets Index Fund,Equity Funds,Regular,Growth
 154757,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Capital Markets Index Fund,Equity Funds,Regular,IDCW
+154913,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,Equity Funds,Direct,Growth
+154914,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,Equity Funds,Direct,IDCW
+154915,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,Equity Funds,Regular,Growth
+154916,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Pharma Index Fund,Equity Funds,Regular,IDCW
 154862,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Realty Index Fund,Equity Funds,Direct,Growth
 154863,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Realty Index Fund,Equity Funds,Direct,IDCW
 154864,Index Funds - Equity Funds,Kotak Mahindra Mutual Fund,Kotak Nifty Realty Index Fund,Equity Funds,Regular,Growth
@@ -7524,8 +7566,26 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 152971,Index Funds - Equity Funds,Mirae Asset Mutual Fund,Mirae Asset Nifty Total Market Index Fund,Equity Funds,Regular,IDCW
 154762,Index Funds - Equity Funds,Motilal Oswal Mutual Fund,Motilal Oswal Nifty REITs & Realty Index Fund,Equity Funds,Direct,Growth
 154763,Index Funds - Equity Funds,Motilal Oswal Mutual Fund,Motilal Oswal Nifty REITs & Realty Index Fund,Equity Funds,Regular,Growth
+152062,Index Funds - Equity Funds,Navi Mutual Fund,NAVI BSE SENSEX INDEX FUND,Equity Funds,Direct,Growth
+152061,Index Funds - Equity Funds,Navi Mutual Fund,NAVI BSE SENSEX INDEX FUND,Equity Funds,Regular,Growth
+149039,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty 50 Index Fund,Equity Funds,Direct,Growth
+149040,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty 50 Index Fund,Equity Funds,Regular,Growth
+152751,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty 500 Multicap 50:25:25 Index Fund,Equity Funds,Direct,Growth
+152750,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty 500 Multicap 50:25:25 Index Fund,Equity Funds,Regular,Growth
+149804,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Bank Index Fund,Equity Funds,Direct,Growth
+149805,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Bank Index Fund,Equity Funds,Regular,Growth
+150515,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty India Manufacturing Index Fund,Equity Funds,Direct,Growth
+150516,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty India Manufacturing Index Fund,Equity Funds,Regular,Growth
+149892,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Midcap 150 Index Fund,Equity Funds,Unknown,Unknown
+149893,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Midcap 150 Index Fund,Equity Funds,Unknown,Unknown
+154026,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Midsmallcap 400 Index Fund,Equity Funds,Regular,Growth
+154027,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Midsmallcap 400 Index Fund,Equity Funds,Direct,Growth
+149447,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Next 50 Index Fund,Equity Funds,Direct,Growth
+149448,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Next 50 Index Fund,Equity Funds,Regular,Growth
 154704,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Reits & Realty Index fund,Equity Funds,Direct,Growth
 154703,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Reits & Realty Index fund,Equity Funds,Regular,Growth
+153362,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Smallcap250 Momentum Quality 100 Index Fund,Equity Funds,Direct,Growth
+153363,Index Funds - Equity Funds,Navi Mutual Fund,Navi Nifty Smallcap250 Momentum Quality 100 Index Fund,Equity Funds,Regular,Growth
 154822,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty 100 Index Fund,Equity Funds,Direct,Growth
 154823,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty 100 Index Fund,Equity Funds,Regular,Growth
 154824,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty 100 Index Fund,Equity Funds,Direct,IDCW
@@ -7538,6 +7598,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154819,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Midcap 150 Index Fund,Equity Funds,Regular,Growth
 154821,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Midcap 150 Index Fund,Equity Funds,Direct,IDCW
 154820,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Midcap 150 Index Fund,Equity Funds,Regular,IDCW
+154935,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Next 50 Index Fund,Equity Funds,Direct,Growth
+154936,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Next 50 Index Fund,Equity Funds,Regular,Growth
+154937,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Next 50 Index Fund,Equity Funds,Direct,IDCW
+154938,Index Funds - Equity Funds,quant Mutual Fund,quant Nifty Next 50 Index Fund,Equity Funds,Regular,IDCW
 143341,Index Funds - Equity Funds,UTI Mutual Fund,UTI - Nifty Next 50 Index Fund,Equity Funds,Direct,Growth
 143340,Index Funds - Equity Funds,UTI Mutual Fund,UTI - Nifty Next 50 Index Fund,Equity Funds,Regular,Growth
 151764,Index Funds - Equity Funds,UTI Mutual Fund,UTI BSE Housing Index Fund,Equity Funds,Direct,Growth
@@ -8736,24 +8800,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 147623,Other Scheme - Index Funds,Motilal Oswal Mutual Fund,Motilal Oswal Nifty Smallcap 250 Index Fund,Index Funds,Direct,Growth
 148381,Other Scheme - Index Funds,Motilal Oswal Mutual Fund,Motilal Oswal S&P 500 Index Fund,Index Funds,Direct,Growth
 148382,Other Scheme - Index Funds,Motilal Oswal Mutual Fund,Motilal Oswal S&P 500 Index Fund,Index Funds,Regular,Growth
-152062,Other Scheme - Index Funds,Navi Mutual Fund,NAVI BSE SENSEX INDEX FUND,Index Funds,Direct,Growth
-152061,Other Scheme - Index Funds,Navi Mutual Fund,NAVI BSE SENSEX INDEX FUND,Index Funds,Regular,Growth
-149039,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty 50 Index Fund,Index Funds,Direct,Growth
-149040,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty 50 Index Fund,Index Funds,Regular,Growth
-152751,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty 500 Multicap 50:25:25 Index Fund,Index Funds,Direct,Growth
-152750,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty 500 Multicap 50:25:25 Index Fund,Index Funds,Regular,Growth
-149804,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Bank Index Fund,Index Funds,Direct,Growth
-149805,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Bank Index Fund,Index Funds,Regular,Growth
-150515,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty India Manufacturing Index Fund,Index Funds,Direct,Growth
-150516,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty India Manufacturing Index Fund,Index Funds,Regular,Growth
-149892,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Midcap 150 Index Fund,Index Funds,Unknown,Unknown
-149893,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Midcap 150 Index Fund,Index Funds,Unknown,Unknown
-154026,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Midsmallcap 400 Index Fund,Index Funds,Regular,Growth
-154027,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Midsmallcap 400 Index Fund,Index Funds,Direct,Growth
-149447,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Next 50 Index Fund,Index Funds,Direct,Growth
-149448,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Next 50 Index Fund,Index Funds,Regular,Growth
-153362,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Smallcap250 Momentum Quality 100 Index Fund,Index Funds,Direct,Growth
-153363,Other Scheme - Index Funds,Navi Mutual Fund,Navi Nifty Smallcap250 Momentum Quality 100 Index Fund,Index Funds,Regular,Growth
 152535,Other Scheme - Index Funds,Navi Mutual Fund,Navi NiftyIT Index Fund,Index Funds,Direct,Growth
 152536,Other Scheme - Index Funds,Navi Mutual Fund,Navi NiftyIT Index Fund,Index Funds,Regular,Growth
 153565,Other Scheme - Index Funds,Nippon India Mutual Fund,Nippon India BSE Sensex Next 30 Index Fund,Index Funds,Direct,IDCW
@@ -9255,7 +9301,6 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 140107,Other Scheme - Other  ETFs,Nippon India Mutual Fund,CPSE ETF,Other ETFs,Direct,Unknown
 153569,Other Scheme - Other  ETFs,Nippon India Mutual Fund,Nippon India BSE Sensex Next 30 ETF,Other ETFs,Direct,Unknown
 131331,Other Scheme - Other  ETFs,Nippon India Mutual Fund,Nippon India ETF BSE Sensex,Other ETFs,Direct,Unknown
-147579,Other Scheme - Other  ETFs,Nippon India Mutual Fund,Nippon India ETF BSE Sensex Next 50,Other ETFs,Direct,Unknown
 140095,Other Scheme - Other  ETFs,Nippon India Mutual Fund,Nippon India ETF Hang Seng BeES,Other ETFs,Direct,Unknown
 121146,Other Scheme - Other  ETFs,Nippon India Mutual Fund,Nippon India ETF Nifty 100,Other ETFs,Direct,Unknown
 140086,Other Scheme - Other  ETFs,Nippon India Mutual Fund,Nippon India ETF Nifty 1D Rate Liquid BeES,Other ETFs,Direct,Unknown
@@ -14217,6 +14262,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 121721,Close Ended Schemes - Income,UTI Mutual Fund,UTI Quarterly Interval Fund - III,Income,Unknown,Unknown
 110024,Close Ended Schemes - Income,UTI Mutual Fund,UTI Quarterly Interval Fund - III,Income,Unknown,Unknown
 110021,Close Ended Schemes - Income,UTI Mutual Fund,UTI Quarterly Interval Fund - III,Income,Unknown,Unknown
+154974,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),Fixed Term Plan,Direct,Growth
+154973,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),Fixed Term Plan,Regular,Growth
+154975,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),Fixed Term Plan,Direct,IDCW
+154976,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan -Series VD (93 Days),Fixed Term Plan,Regular,IDCW
 154887,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days),Fixed Term Plan,Regular,Growth
 154886,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days),Fixed Term Plan,Direct,Growth
 154889,Income/Debt Oriented Schemes - Fixed Term Plan,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days),Fixed Term Plan,Direct,IDCW
@@ -14235,6 +14284,10 @@ Code,Scheme Category,AMC,Scheme Name,Cateogory,Plan,Growth/IDCW
 154879,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 336,Fixed Term Plan,Direct,IDCW
 154881,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 336,Fixed Term Plan,Regular,Growth
 154880,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 336,Fixed Term Plan,Regular,IDCW
+154983,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,Fixed Term Plan,Direct,Growth
+154984,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,Fixed Term Plan,Direct,IDCW
+154986,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,Fixed Term Plan,Regular,Growth
+154985,Income/Debt Oriented Schemes - Fixed Term Plan,Kotak Mahindra Mutual Fund,Kotak Fixed Maturity Plan Series 337,Fixed Term Plan,Regular,IDCW
 154834,Income/Debt Oriented Schemes - Fixed Term Plan,Mirae Asset Mutual Fund,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,Fixed Term Plan,Direct,Growth
 154835,Income/Debt Oriented Schemes - Fixed Term Plan,Mirae Asset Mutual Fund,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,Fixed Term Plan,Direct,IDCW
 154836,Income/Debt Oriented Schemes - Fixed Term Plan,Mirae Asset Mutual Fund,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,Fixed Term Plan,Regular,Growth
